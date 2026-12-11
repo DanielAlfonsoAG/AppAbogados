@@ -31,7 +31,7 @@ public class LogCasosJpaController implements Serializable {
         return emf.createEntityManager();
     }
     public LogCasosJpaController(){
-            emf = Persistence.createEntityManagerFactory("valbuenaAbogadosPU");
+            emf = JPAUtil.getEntityManagerFactory();
     }
     public void create(LogCasos logCasos) {
         EntityManager em = null;

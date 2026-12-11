@@ -33,7 +33,7 @@ public class AbogadoJpaController implements Serializable {
         return emf.createEntityManager();
     }
     public AbogadoJpaController(){
-            emf = Persistence.createEntityManagerFactory("valbuenaAbogadosPU");
+            emf = JPAUtil.getEntityManagerFactory();
     }
     public void create(Abogado abogado) {
         if (abogado.getListaCasos() == null) {

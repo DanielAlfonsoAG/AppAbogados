@@ -31,7 +31,7 @@ public class DatosJpaController implements Serializable {
         return emf.createEntityManager();
     }
     public DatosJpaController(){
-            emf = Persistence.createEntityManagerFactory("valbuenaAbogadosPU");
+            emf = JPAUtil.getEntityManagerFactory();
     }
     public void create(Datos datos) {
         EntityManager em = null;
